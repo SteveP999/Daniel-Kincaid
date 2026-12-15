@@ -32,14 +32,18 @@
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/daniel-kincaid-every-little-maybe-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/yqazu7n0kmft3lwjbl7u9/Daniel-Kincaid-Every-Little-Maybe-Album-Cut-Mastered-MP3.mp3?rlkey=d5wm2e19jp90fvh8jb3x1idv0&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/yqazu7n0kmft3lwjbl7u9/Daniel-Kincaid-Every-Little-Maybe-Album-Cut-Mastered-MP3.mp3?rlkey=d5wm2e19jp90fvh8jb3x1idv0&raw=1",
+    "audio": "https://www.dropbox.com/scl/fi/m7iueflavc0pkh5abazvc/Daniel-Kincaid-Every-Little-Maybe-Humanized-Master.mp3?rlkey=ffmjrest2ypy055ukk21uchny&st=8pq4wlvf&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/m7iueflavc0pkh5abazvc/Daniel-Kincaid-Every-Little-Maybe-Humanized-Master.mp3?rlkey=ffmjrest2ypy055ukk21uchny&st=8pq4wlvf&raw=1",
     "videos": [],
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "i_was_a_song",
