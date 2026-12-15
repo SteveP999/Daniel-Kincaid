@@ -239,14 +239,18 @@
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/daniel-kincaid-i-freeze-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/9yvwto17rwdgvk10owseh/daniel-kincaid-i-freeze-MP3-mastered.mp3?rlkey=n0w73rsvsqq2d0o6554353vd2&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/9yvwto17rwdgvk10owseh/daniel-kincaid-i-freeze-MP3-mastered.mp3?rlkey=n0w73rsvsqq2d0o6554353vd2&raw=1",
+    "audio": "https://www.dropbox.com/scl/fi/48q21ri2lm9zgt81pg3xj/I-Freeze-Core-Humanized-Master.mp3?rlkey=r5dcdobk10vv7r5xwspof1mlp&st=hp9fy2lu&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/48q21ri2lm9zgt81pg3xj/I-Freeze-Core-Humanized-Master.mp3?rlkey=r5dcdobk10vv7r5xwspof1mlp&st=hp9fy2lu&raw=1",
     "videos": [],
     "includeOnRadio": false,
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "already_gone_acoustic",
