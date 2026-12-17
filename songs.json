@@ -498,7 +498,7 @@
     "num": "21",
     "title": "Still Falling For You (Acoustic)",
     "artist": "Daniel Kincaid",
-    "album": "Running Out of Reasons Acoustic",
+    "album": "Running Out of Reasons",
     "trackNumber": 7,
     "albumOrder": 7,
     "albumCover": "images/covers/daniel-kincaid-running-out-of-reasons-acoustic-ALBUM-cover.png",
@@ -512,7 +512,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "daniel-kincaid-two-tickets-to-anywhere-acoustic",
