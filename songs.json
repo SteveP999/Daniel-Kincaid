@@ -448,7 +448,7 @@
     "num": "19",
     "title": "If I Could Love You Again (Acoustic)",
     "artist": "Daniel Kincaid",
-    "album": "Running Out of Reasons Acoustic",
+    "album": "Running Out of Reasons",
     "trackNumber": 4,
     "albumOrder": 4,
     "albumCover": "images/covers/daniel-kincaid-running-out-of-reasons-acoustic-ALBUM-cover.png",
@@ -462,7 +462,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "just_this_once_acoustic",
