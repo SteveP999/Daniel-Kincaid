@@ -5,8 +5,8 @@
     "title": "Give or Take",
     "artist": "Daniel Kincaid",
     "album": "All of It",
-    "cover": "",
-    "audioSrc": "https://www.dropbox.com/scl/fi/ndeti5bo8906jlef6e33d/Daniel-Kincaid-Give-or-Take-V1-Acoustic-Intimate-Humanized-Master.mp3?rlkey=95pi9j1luzome89biv9esupt3&raw=1",
+    "cover": "images/covers/daniel-kincaid-give-or-take-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/sdk5jqmy99lxryl50z8ox/Daniel-Kincaid-Give-or-Take-V2-Acoustic-Wildcard-Humanized-Master.mp3?rlkey=kg8jdgccdy7nohn71yttnnwi9&raw=1",
     "videos": []
   },
   "tracks": [
@@ -22,7 +22,7 @@
       "title": "Every Little Maybe",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-every-little-maybe-cover.png",
+      "cover": "images/covers/daniel-kincaid-every-little-maybe-cover(1).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/ion8ljxcgknwlglpj9698/Daniel-Kincaid-Every-Little-Maybe-Studio-Humanized-Master.mp3?rlkey=ahfk9ygjtkdz6ujogt2aw0yrm&raw=1",
       "videos": []
     },
@@ -30,7 +30,7 @@
       "title": "Good Night, Good Luck, Goodbye",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover.png",
+      "cover": "images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover(3).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/jyj79cv506lm2k8o4a8g1/Daniel-Kincaid-Good-Night-Good-Luck-Goodbye-Acoustic-Humanized-Master.mp3?rlkey=gnee2on1skr7aruor1px6jnra&raw=1",
       "videos": []
     },
@@ -38,7 +38,7 @@
       "title": "I Was a Song (Acoustic)",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-i-was-a-song-acoustic-cover.png",
+      "cover": "images/covers/daniel-kincaid-i-was-a-song-cover(1).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/74g9z5pdjo1wm2hj6t8bh/Daniel-Kincaid-I-Was-a-Song-Acoustic-Humanized-Master.mp3?rlkey=998oof2ndk8gxu95589xgee9t&raw=1",
       "videos": []
     },
@@ -46,7 +46,7 @@
       "title": "If I Could Love You Again",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-if-i-could-love-you-again-cover.png",
+      "cover": "images/covers/daniel-kincaid-if-i-could-love-you-again-cover(1).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/fy593seco98cuqjzcx0s1/Daniel-Kincaid-If-I-Could-Love-You-Again-Studio-Humanized-Master.mp3?rlkey=264le3u8jigd3kxw6qw01xzj4&raw=1",
       "videos": []
     },
@@ -62,7 +62,7 @@
       "title": "Never Say Forever (Acoustic)",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-never-say-forever-acoustic-cover.png",
+      "cover": "images/covers/daniel-kincaid-never-say-forever-cover(1).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/0wmi4p9yigrykcje9gc47/Daniel-Kincaid-Never-Say-Forever-Acoustic-Humanized-Master.mp3?rlkey=h3xo7yy3vlq22qbu86sqm5kky&raw=1",
       "videos": []
     },
@@ -70,7 +70,7 @@
       "title": "Running Out of Reasons (Acoustic)",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-running-out-of-reasons-acoustic-cover.png",
+      "cover": "images/covers/daniel-kincaid-running-out-of-reasons-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/uztgcl058diyx6vonhu5u/Daniel-Kincaid-Running-Out-of-Reasons-Acoustic-Humanized-Master.mp3?rlkey=hvzx95u4mbb8w8l7oszl80iuf&raw=1",
       "videos": []
     },
@@ -78,7 +78,7 @@
       "title": "Still Falling For You",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-still-falling-for-you-cover.png",
+      "cover": "images/covers/daniel-kincaid-still-falling-for-you-cover(4).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/p2lbp5h4nfgnbitiiea0h/Daniel-Kincaid-Still-Falling-for-You-Studio-Humanized-Master.mp3?rlkey=cdhigs1392cha8n3eba6uzsdz&raw=1",
       "videos": []
     },
@@ -86,7 +86,7 @@
       "title": "Two Tickets To Anywhere",
       "artist": "Daniel Kincaid",
       "album": "All of It",
-      "cover": "images/covers/daniel-kincaid-two-tickets-to-anywhere-cover.png",
+      "cover": "images/covers/daniel-kincaid-two-tickets-to-anywhere-cover(4).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/69kki2djgolcijb1ypxal/Daniel-Kincaid-Two-Tickets-to-Anywhere-Studio-Humanized-Master.mp3?rlkey=xs4rpuenlwl2847j3qgwc2c7p&raw=1",
       "videos": []
     },

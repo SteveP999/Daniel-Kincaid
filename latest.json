@@ -3,9 +3,9 @@
   "artist": "Daniel Kincaid",
   "album": "All of It",
   "type": "Latest Single",
-  "cover": "",
-  "image": "",
-  "audio": "https://www.dropbox.com/scl/fi/ndeti5bo8906jlef6e33d/Daniel-Kincaid-Give-or-Take-V1-Acoustic-Intimate-Humanized-Master.mp3?rlkey=95pi9j1luzome89biv9esupt3&raw=1",
-  "audioSrc": "https://www.dropbox.com/scl/fi/ndeti5bo8906jlef6e33d/Daniel-Kincaid-Give-or-Take-V1-Acoustic-Intimate-Humanized-Master.mp3?rlkey=95pi9j1luzome89biv9esupt3&raw=1",
+  "cover": "images/covers/daniel-kincaid-give-or-take-cover.png",
+  "image": "images/covers/daniel-kincaid-give-or-take-cover.png",
+  "audio": "https://www.dropbox.com/scl/fi/sdk5jqmy99lxryl50z8ox/Daniel-Kincaid-Give-or-Take-V2-Acoustic-Wildcard-Humanized-Master.mp3?rlkey=kg8jdgccdy7nohn71yttnnwi9&raw=1",
+  "audioSrc": "https://www.dropbox.com/scl/fi/sdk5jqmy99lxryl50z8ox/Daniel-Kincaid-Give-or-Take-V2-Acoustic-Wildcard-Humanized-Master.mp3?rlkey=kg8jdgccdy7nohn71yttnnwi9&raw=1",
   "videos": []
 }
