@@ -99,6 +99,14 @@
       "videos": []
     },
     {
+      "title": "Every Little Maybe (Acoustic)",
+      "artist": "Daniel Kincaid",
+      "album": "Running Out of Reasons",
+      "cover": "images/covers/daniel-kincaid-every-little-maybe-acoustic-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/nd9rduu6whs4e1ux405xe/Every-Little-Maybe-Guitar-and-Vocals-Mastered-MP3.mp3?rlkey=0gjwex7bq2s3ueej92z54efq4&raw=1",
+      "videos": []
+    },
+    {
       "title": "I Was a Song",
       "artist": "Daniel Kincaid",
       "album": "Running Out of Reasons",
@@ -113,11 +121,43 @@
       ]
     },
     {
+      "title": "If I Could Love You Again (Acoustic)",
+      "artist": "Daniel Kincaid",
+      "album": "Running Out of Reasons",
+      "cover": "images/covers/daniel-kincaid-if-i-could-love-you-again-acoustic-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/jmo6l2jfrqolpnl8gth2r/daniel-kincaid-if-i-could-love-you-again-acoustic-mp3.mp3?rlkey=bvidcpl1ng08kobp64r5fqqxg&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Just This Once (Acoustic)",
+      "artist": "Daniel Kincaid",
+      "album": "Running Out of Reasons",
+      "cover": "images/covers/daniel-kincaid-just-this-once-acoustic-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/dmp9xepktkg5lcozhipnl/Just-This-Once-Acoustic-Mastered-MP3.wav?rlkey=i188wzibt9uyzvjfuwa4bh4cp&raw=1",
+      "videos": []
+    },
+    {
       "title": "Running Out of Reasons",
       "artist": "Daniel Kincaid",
       "album": "Running Out of Reasons",
       "cover": "images/covers/daniel-kincaid-running-out-of-reasons-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/jozx0hhyrkk4e4w3qohqq/Daniel-Kincaid-Running-Out-Of-Reasons-Studio-Mastered-MP3.mp3?rlkey=3sig8j1al2ttgrj36q94m762i&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Still Falling For You (Acoustic)",
+      "artist": "Daniel Kincaid",
+      "album": "Running Out of Reasons",
+      "cover": "images/covers/daniel-kincaid-still-falling-for-you-acoustic-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/311thg22xifv26fr5ig90/daniel-kincaid-still-falling-for-you-acoustic-mp3.mp3?rlkey=wigwtwksu5gaikiw6d7tpvb8q&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Two Tickets to Anywhere (Acoustic)",
+      "artist": "Daniel Kincaid",
+      "album": "Running Out of Reasons",
+      "cover": "images/covers/daniel-kincaid-two-tickets-to-anywhere-acoustic-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/fs9jhg71t4cares7cinfa/daniel-kincaid-two-tickets-to-anywhere-acoustic-mp3.mp3?rlkey=3opi1aeo4sclkts0n9xskw9w5&raw=1",
       "videos": []
     },
     {
@@ -134,46 +174,6 @@
       "album": "Running Out of Reasons",
       "cover": "images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/6e07sh44fkk2rpa3wmdud/daniel-kincaid-good-luck-goodbye-MP3.mp3?rlkey=9g6ykvuqvvtho7kz0cets9yae&raw=1",
-      "videos": []
-    },
-    {
-      "title": "Every Little Maybe (Acoustic)",
-      "artist": "Daniel Kincaid",
-      "album": "Running Out of Reasons Acoustic",
-      "cover": "images/covers/daniel-kincaid-every-little-maybe-acoustic-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/nd9rduu6whs4e1ux405xe/Every-Little-Maybe-Guitar-and-Vocals-Mastered-MP3.mp3?rlkey=0gjwex7bq2s3ueej92z54efq4&raw=1",
-      "videos": []
-    },
-    {
-      "title": "If I Could Love You Again (Acoustic)",
-      "artist": "Daniel Kincaid",
-      "album": "Running Out of Reasons Acoustic",
-      "cover": "images/covers/daniel-kincaid-if-i-could-love-you-again-acoustic-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/jmo6l2jfrqolpnl8gth2r/daniel-kincaid-if-i-could-love-you-again-acoustic-mp3.mp3?rlkey=bvidcpl1ng08kobp64r5fqqxg&raw=1",
-      "videos": []
-    },
-    {
-      "title": "Just This Once (Acoustic)",
-      "artist": "Daniel Kincaid",
-      "album": "Running Out of Reasons Acoustic",
-      "cover": "images/covers/daniel-kincaid-just-this-once-acoustic-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/dmp9xepktkg5lcozhipnl/Just-This-Once-Acoustic-Mastered-MP3.wav?rlkey=i188wzibt9uyzvjfuwa4bh4cp&raw=1",
-      "videos": []
-    },
-    {
-      "title": "Still Falling For You (Acoustic)",
-      "artist": "Daniel Kincaid",
-      "album": "Running Out of Reasons Acoustic",
-      "cover": "images/covers/daniel-kincaid-still-falling-for-you-acoustic-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/311thg22xifv26fr5ig90/daniel-kincaid-still-falling-for-you-acoustic-mp3.mp3?rlkey=wigwtwksu5gaikiw6d7tpvb8q&raw=1",
-      "videos": []
-    },
-    {
-      "title": "Two Tickets to Anywhere (Acoustic)",
-      "artist": "Daniel Kincaid",
-      "album": "Running Out of Reasons Acoustic",
-      "cover": "images/covers/daniel-kincaid-two-tickets-to-anywhere-acoustic-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/fs9jhg71t4cares7cinfa/daniel-kincaid-two-tickets-to-anywhere-acoustic-mp3.mp3?rlkey=3opi1aeo4sclkts0n9xskw9w5&raw=1",
       "videos": []
     }
   ]
